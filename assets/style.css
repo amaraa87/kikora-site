@@ -1,0 +1,20 @@
+:root { --ink: #14121f; --soft: #5b586b; --paper: #fdfdfb; --card: #f1effc; --accent: #3a17e0; --line: #dcd8f3; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --ink: #f2f1f8; --soft: #aeabc0; --paper: #100f18; --card: #1d1b2b; --accent: #a99bff; --line: #34314a; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+.wrap { max-width: 44rem; margin: 0 auto; padding: 1.25rem; }
+header, footer { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; align-items: center; justify-content: space-between; }
+header .name { display: flex; align-items: center; gap: .6rem; font-weight: 700; color: var(--ink); text-decoration: none; }
+header img { width: 2.25rem; height: 2.25rem; border-radius: .55rem; }
+nav a { margin-left: 1rem; }
+nav a:first-child { margin-left: 0; }
+a { color: var(--accent); }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+h1 { font-size: clamp(1.9rem, 6vw, 2.8rem); line-height: 1.15; margin: 2.5rem 0 .75rem; text-wrap: balance; }
+h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.25rem 0 .5rem; }
+.sub { color: var(--soft); font-size: 1.15rem; margin-top: 0; }
+.note, details { background: var(--card); border: 1px solid var(--line); border-radius: 1rem; padding: 1rem 1.15rem; margin: 1rem 0; }
+summary { font-weight: 600; cursor: pointer; }
+.caption { background: var(--card); border-radius: 1rem; padding: 1.25rem; margin: 2rem 0; }
+.caption p { margin: 0; } .caption .ja { font-size: 1.7rem; font-weight: 600; line-height: 1.4; }
+footer { border-top: 1px solid var(--line); margin-top: 3rem; padding: 1.25rem 0; color: var(--soft); font-size: .9rem; }
